@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "siteName": "Speedy Dragkrok",
+    "tagline": "Dragkrok med montering i Eskilstuna"
+  },
+  "nav": {
+    "dragkrokar": "Dragkrokar",
+    "boka": "Boka montering",
+    "omOss": "Om oss",
+    "garanti": "Garanti",
+    "faq": "Vanliga frågor",
+    "kontakt": "Kontakt",
+    "phone": "016-542 38 28"
+  },
+  "hero": {
+    "kicker": "Eskilstuna · Mått Johanssons Väg 14",
+    "title": "Hitta rätt dragkrok till din bil — på 60 sekunder",
+    "subtitle": "Pris inkl. montering · 5 års garanti · Boka tid i Eskilstuna",
+    "regnrLabel": "Skriv ditt regnummer",
+    "regnrPlaceholder": "ABC 123",
+    "submit": "Hitta dragkrok",
+    "submitting": "Söker din bil…",
+    "manualLink": "Hittar vi inte din bil? Välj manuellt",
+    "errorInvalid": "Ogiltigt regnummer. Format: ABC 123 eller ABC 12A.",
+    "errorNotFound": "Vi hittade inte bilen. Försök igen eller välj manuellt.",
+    "errorDown": "Söktjänsten är tillfälligt nere. Ring oss på 016-542 38 28."
+  },
+  "trust": {
+    "warranty": "5 års garanti",
+    "priceFrom": "Pris från 3 690 kr inkl. montering",
+    "leadTime": "Montering inom 7 dagar",
+    "cheaper": "300 kr billigare än Dragkrokexperten"
+  },
+  "workshop": {
+    "rating": "4.6/5 på Reco",
+    "volume": "50+ monteringar per månad",
+    "address": "Mått Johanssons Väg 14, 633 46 Eskilstuna",
+    "hours": "Mån–Fre 08:00–17:00"
+  },
+  "result": {
+    "vehicleHeading": "Din bil",
+    "compatibleHeading": "Dragkrokar som passar",
+    "fast": "Fast dragkrok",
+    "fastDesc": "För dig som drar släp regelbundet. Alltid synlig.",
+    "avtagbar": "Avtagbar dragkrok",
+    "avtagbarDesc": "Diskret — tas av när du inte drar släp.",
+    "elektrisk": "Elektrisk infällbar",
+    "elektriskDesc": "Fälls ut med en knapp. Premium-känsla.",
+    "hardware": "Hårdvara",
+    "elsats": "Elsats (7-pin)",
+    "montering": "Montering",
+    "total": "Totalt inkl. moms",
+    "competitorPrice": "Dragkrokexperten",
+    "savings": "Du sparar 300 kr",
+    "warranty": "5 års garanti",
+    "bookCta": "Boka montering",
+    "notSure": "Inte säker vilken du behöver?",
+    "callUs": "Ring oss: 016-542 38 28",
+    "back": "← Tillbaka",
+    "noProducts": "Vi har just nu ingen dragkrok för denna bil. Ring oss så löser vi det.",
+    "leadTime": "Levereras inom",
+    "days": "dagar"
+  },
+  "booking": {
+    "title": "Boka montering",
+    "stepSlot": "1. Tid",
+    "stepContact": "2. Uppgifter",
+    "stepPay": "3. Betalning",
+    "slotHeading": "Välj tid i Eskilstuna",
+    "slotHelp": "Monteringen tar ca 2 timmar. Mått Johanssons Väg 14.",
+    "noSlots": "Inga lediga tider denna vecka — välj nästa.",
+    "next": "Nästa →",
+    "back": "← Tillbaka",
+    "contactHeading": "Dina uppgifter",
+    "firstName": "Förnamn",
+    "lastName": "Efternamn",
+    "phone": "Telefon",
+    "email": "E-post",
+    "message": "Meddelande (frivilligt)",
+    "regnrLabel": "Regnummer",
+    "consent": "Jag godkänner integritetspolicyn",
+    "payHeading": "Betalning",
+    "payInfo": "För att säkra din tid betalar du en deposition på 990 kr nu. Resten betalas vid montering.",
+    "depositLabel": "Deposition idag",
+    "remainingLabel": "Resterande vid montering",
+    "methodKlarna": "Klarna",
+    "methodSwish": "Swish",
+    "methodCard": "Kort",
+    "klarnaInfo": "Du omdirigeras till Klarna för säker betalning. Dela upp i 3 räntefria delar.",
+    "swishInfo": "Öppna Swish-appen för att bekräfta betalningen.",
+    "cardInfo": "Visa, Mastercard. Säker betalning via Stripe.",
+    "payCta": "Betala 990 kr och boka",
+    "processing": "Behandlar betalning…",
+    "donesTitle": "Din tid är bokad",
+    "donesIntro": "Tack! Vi har skickat en bekräftelse till din e-post och telefon.",
+    "doneNumber": "Bokningsnummer",
+    "doneWhen": "När",
+    "doneWhere": "Var",
+    "doneCta": "Tillbaka till startsidan"
+  },
+  "catalog": {
+    "title": "Alla dragkrokar",
+    "subtitle": "Welcome till vårt sortiment. Filtrera efter bil och typ.",
+    "filterType": "Typ",
+    "filterBrand": "Märke",
+    "all": "Alla",
+    "noResult": "Inga produkter matchar filtret."
+  },
+  "footer": {
+    "company": "Speedy Bilservice Eskilstuna",
+    "address": "Mått Johanssons Väg 14, 633 46 Eskilstuna",
+    "phone": "016-542 38 28",
+    "email": "eskilstuna@speedybilservice.se",
+    "hours": "Mån–Fre 08:00–17:00",
+    "links": "Snabblänkar",
+    "legal": "Juridiskt",
+    "villkor": "Köpevillkor",
+    "integritetspolicy": "Integritetspolicy",
+    "cookies": "Cookies",
+    "copyright": "© 2026 Speedy Bilservice Eskilstuna. Alla rättigheter förbehållna."
+  },
+  "cookies": {
+    "message": "Vi använder cookies för att förbättra din upplevelse och mäta trafik.",
+    "accept": "Acceptera alla",
+    "necessary": "Endast nödvändiga",
+    "settings": "Inställningar"
+  },
+  "about": {
+    "title": "Om Speedy Bilservice Eskilstuna",
+    "intro": "Vi är en lokal bilverkstad i Eskilstuna som monterar dragkrokar med 5 års garanti. Snabbt, prisvärt och nära.",
+    "yearsBadge": "Bilverkstad i Eskilstuna",
+    "reviewsBadge": "4.6/5 på Reco",
+    "valuesTitle": "Varför oss",
+    "v1Title": "Lokala",
+    "v1Body": "Vi finns på plats i Eskilstuna. Du pratar alltid med en mekaniker.",
+    "v2Title": "300 kr billigare",
+    "v2Body": "Jämför med Dragkrokexperten. Vi matchar — och drar av 300 kr.",
+    "v3Title": "5 års garanti",
+    "v3Body": "På både hårdvara och montering. Vi står för jobbet."
+  },
+  "warranty": {
+    "title": "5 års garanti",
+    "intro": "Vi ger 5 års garanti på alla dragkrokar och tillhörande elsats vi monterar.",
+    "coversTitle": "Vad garantin omfattar",
+    "covers": [
+      "Hårdvarufel på dragkroken",
+      "Fel i elsats orsakat av monteringen",
+      "Lossning av infästning under normal användning"
+    ],
+    "notCoversTitle": "Vad garantin INTE omfattar",
+    "notCovers": [
+      "Skada från överbelastning utöver bilens släpvikt",
+      "Yttre åverkan, krock, rost från grus/salt",
+      "Modifikation utförd av tredje part"
+    ],
+    "claimTitle": "Reklamera",
+    "claimBody": "Maila bokning@speedybilservice.se med bokningsnummer och beskrivning. Vi återkommer inom 1 arbetsdag."
+  },
+  "faq": {
+    "title": "Vanliga frågor",
+    "items": [
+      { "q": "Behöver bilen besiktigas efter montering?", "a": "Nej. Vi registrerar monteringen direkt till Transportstyrelsen via vår verkstadsbehörighet — du behöver inte göra något extra." },
+      { "q": "Hur lång tid tar monteringen?", "a": "Cirka 2 timmar för de flesta bilar. Elektriska infällbara kan ta upp till 3 timmar." },
+      { "q": "Klarar min bil dragkrok?", "a": "Nästan alla personbilar och SUV. Skriv ditt regnummer på startsidan så ser du direkt." },
+      { "q": "Vad är skillnaden mellan fast och avtagbar?", "a": "Fast sitter alltid på. Avtagbar tas av när du inte drar släp — diskret men kostar något mer." },
+      { "q": "Påverkar dragkroken min bilförsäkring?", "a": "Nej, så länge den är typgodkänd. Vi använder endast typgodkända dragkrokar från Westfalia, Brink, Thule och Bosal." },
+      { "q": "Hur mycket får jag dra?", "a": "Bilens släpvikt visas i ditt registreringsbevis. På resultatsidan visar vi vad just din bil får dra." },
+      { "q": "Kan jag betala med Klarna?", "a": "Ja. Du kan dela upp i 3 räntefria delar via Klarna, betala med Swish eller kort." },
+      { "q": "Vad händer om jag avbokar?", "a": "Avbokar du senast 48 timmar innan får du tillbaka depositionen. Senare avbokning — vi behåller 490 kr för utlagd tid." },
+      { "q": "Är 300 kr-rabatten på allt?", "a": "Ja. Vi matchar Dragkrokexperten på alla våra dragkrokar och drar av 300 kr på totalpriset inkl. montering." },
+      { "q": "Erbjuder ni mobil montering?", "a": "Inte ännu. Vi monterar i vår verkstad på Mått Johanssons Väg 14 i Eskilstuna." }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Vi svarar oftast inom en arbetsdag. Vill du prata direkt — ring oss.",
+    "address": "Adress",
+    "phone": "Telefon",
+    "email": "E-post",
+    "hours": "Öppettider",
+    "weekdays": "Mån–Fre",
+    "weekend": "Lör–Sön",
+    "closed": "Stängt",
+    "directions": "Vägbeskrivning"
+  },
+  "legal": {
+    "villkorTitle": "Köpevillkor",
+    "integritetTitle": "Integritetspolicy",
+    "cookiesTitle": "Cookies"
+  },
+  "errors": {
+    "notFoundTitle": "Sidan finns inte",
+    "notFoundBody": "Vi hittade inte sidan du letade efter. Tillbaka till startsidan?",
+    "goHome": "Till startsidan",
+    "serverTitle": "Något gick fel",
+    "serverBody": "Försök igen om en stund eller ring oss på 016-542 38 28.",
+    "retry": "Försök igen"
+  }
+}

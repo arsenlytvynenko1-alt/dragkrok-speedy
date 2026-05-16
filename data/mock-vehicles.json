@@ -1,0 +1,12 @@
+{
+  "ABC123": { "make": "Volvo", "model": "XC60", "year": 2019, "fuel": "Diesel", "towingCapacityKg": 2400, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-volvo-xc60", "westfalia-detach-volvo-xc60", "westfalia-elek-volvo-xc60"] },
+  "DEF456": { "make": "Volvo", "model": "V60", "year": 2021, "fuel": "Hybrid", "towingCapacityKg": 1800, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-volvo-v60", "westfalia-detach-volvo-v60", "thule-elek-volvo-v60"] },
+  "GHI789": { "make": "Volkswagen", "model": "Tiguan", "year": 2020, "fuel": "Diesel", "towingCapacityKg": 2500, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-vw-tiguan", "westfalia-detach-vw-tiguan", "westfalia-elek-vw-tiguan"] },
+  "JKL012": { "make": "Volkswagen", "model": "Golf", "year": 2018, "fuel": "Bensin", "towingCapacityKg": 1600, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-vw-golf", "bosal-detach-vw-golf"] },
+  "MNO345": { "make": "Toyota", "model": "RAV4", "year": 2022, "fuel": "Hybrid", "towingCapacityKg": 1650, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-toyota-rav4", "westfalia-detach-toyota-rav4", "westfalia-elek-toyota-rav4"] },
+  "PQR678": { "make": "BMW", "model": "X3", "year": 2020, "fuel": "Diesel", "towingCapacityKg": 2400, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-bmw-x3", "westfalia-detach-bmw-x3", "westfalia-elek-bmw-x3"] },
+  "STU901": { "make": "Audi", "model": "Q5", "year": 2019, "fuel": "Diesel", "towingCapacityKg": 2400, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-audi-q5", "westfalia-detach-audi-q5", "westfalia-elek-audi-q5"] },
+  "VXY234": { "make": "Skoda", "model": "Octavia", "year": 2021, "fuel": "Bensin", "towingCapacityKg": 2000, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-skoda-octavia", "bosal-detach-skoda-octavia"] },
+  "ZAB567": { "make": "Tesla", "model": "Model Y", "year": 2023, "fuel": "El", "towingCapacityKg": 1600, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-tesla-modely", "westfalia-detach-tesla-modely"] },
+  "CDE890": { "make": "Kia", "model": "Sorento", "year": 2022, "fuel": "Hybrid", "towingCapacityKg": 2500, "silhouetteUrl": null, "compatibleProductIds": ["brink-fast-kia-sorento", "westfalia-detach-kia-sorento", "westfalia-elek-kia-sorento"] }
+}

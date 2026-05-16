@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "siteName": "Speedy Dragkrok",
+    "tagline": "Tow bars with installation in Eskilstuna"
+  },
+  "nav": {
+    "dragkrokar": "Tow bars",
+    "boka": "Book installation",
+    "omOss": "About us",
+    "garanti": "Warranty",
+    "faq": "FAQ",
+    "kontakt": "Contact",
+    "phone": "+46 16-542 38 28"
+  },
+  "hero": {
+    "kicker": "Eskilstuna · Mått Johanssons Väg 14",
+    "title": "Find the right tow bar for your car — in 60 seconds",
+    "subtitle": "Price incl. installation · 5-year warranty · Book a slot in Eskilstuna",
+    "regnrLabel": "Enter your registration number",
+    "regnrPlaceholder": "ABC 123",
+    "submit": "Find tow bar",
+    "submitting": "Looking up your car…",
+    "manualLink": "Can't find your car? Pick manually",
+    "errorInvalid": "Invalid registration number. Format: ABC 123 or ABC 12A.",
+    "errorNotFound": "We couldn't find that car. Try again or pick manually.",
+    "errorDown": "Lookup is temporarily down. Call us on 016-542 38 28."
+  },
+  "trust": {
+    "warranty": "5-year warranty",
+    "priceFrom": "From 3 690 kr incl. installation",
+    "leadTime": "Installation within 7 days",
+    "cheaper": "300 kr cheaper than Dragkrokexperten"
+  },
+  "workshop": {
+    "rating": "4.6/5 on Reco",
+    "volume": "50+ installations per month",
+    "address": "Mått Johanssons Väg 14, 633 46 Eskilstuna",
+    "hours": "Mon–Fri 08:00–17:00"
+  },
+  "result": {
+    "vehicleHeading": "Your car",
+    "compatibleHeading": "Tow bars that fit",
+    "fast": "Fixed tow bar",
+    "fastDesc": "For frequent towing. Always visible.",
+    "avtagbar": "Detachable tow bar",
+    "avtagbarDesc": "Discreet — remove it when you don't tow.",
+    "elektrisk": "Electric retractable",
+    "elektriskDesc": "Deploys at the push of a button. Premium feel.",
+    "hardware": "Hardware",
+    "elsats": "Wiring kit (7-pin)",
+    "montering": "Installation",
+    "total": "Total incl. VAT",
+    "competitorPrice": "Dragkrokexperten",
+    "savings": "You save 300 kr",
+    "warranty": "5-year warranty",
+    "bookCta": "Book installation",
+    "notSure": "Not sure which one you need?",
+    "callUs": "Call us: 016-542 38 28",
+    "back": "← Back",
+    "noProducts": "We currently have no tow bar for this car. Call us and we'll sort it.",
+    "leadTime": "Delivered within",
+    "days": "days"
+  },
+  "booking": {
+    "title": "Book installation",
+    "stepSlot": "1. Time",
+    "stepContact": "2. Details",
+    "stepPay": "3. Payment",
+    "slotHeading": "Pick a time in Eskilstuna",
+    "slotHelp": "Installation takes ~2 hours. Mått Johanssons Väg 14.",
+    "noSlots": "No slots this week — try next week.",
+    "next": "Next →",
+    "back": "← Back",
+    "contactHeading": "Your details",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phone": "Phone",
+    "email": "Email",
+    "message": "Message (optional)",
+    "regnrLabel": "Registration number",
+    "consent": "I accept the privacy policy",
+    "payHeading": "Payment",
+    "payInfo": "To secure your slot you pay a 990 kr deposit now. The rest is paid at installation.",
+    "depositLabel": "Deposit today",
+    "remainingLabel": "Remaining at installation",
+    "methodKlarna": "Klarna",
+    "methodSwish": "Swish",
+    "methodCard": "Card",
+    "klarnaInfo": "You'll be redirected to Klarna. Split into 3 interest-free parts.",
+    "swishInfo": "Open the Swish app to confirm the payment.",
+    "cardInfo": "Visa, Mastercard. Secure payment via Stripe.",
+    "payCta": "Pay 990 kr and book",
+    "processing": "Processing payment…",
+    "donesTitle": "Your slot is booked",
+    "donesIntro": "Thanks! We've sent a confirmation to your email and phone.",
+    "doneNumber": "Booking number",
+    "doneWhen": "When",
+    "doneWhere": "Where",
+    "doneCta": "Back to home"
+  },
+  "catalog": {
+    "title": "All tow bars",
+    "subtitle": "Welcome to our catalogue. Filter by car and type.",
+    "filterType": "Type",
+    "filterBrand": "Brand",
+    "all": "All",
+    "noResult": "No products match the filter."
+  },
+  "footer": {
+    "company": "Speedy Bilservice Eskilstuna",
+    "address": "Mått Johanssons Väg 14, 633 46 Eskilstuna",
+    "phone": "+46 16-542 38 28",
+    "email": "eskilstuna@speedybilservice.se",
+    "hours": "Mon–Fri 08:00–17:00",
+    "links": "Quick links",
+    "legal": "Legal",
+    "villkor": "Terms",
+    "integritetspolicy": "Privacy policy",
+    "cookies": "Cookies",
+    "copyright": "© 2026 Speedy Bilservice Eskilstuna. All rights reserved."
+  },
+  "cookies": {
+    "message": "We use cookies to improve your experience and measure traffic.",
+    "accept": "Accept all",
+    "necessary": "Only necessary",
+    "settings": "Settings"
+  },
+  "about": {
+    "title": "About Speedy Bilservice Eskilstuna",
+    "intro": "We are a local car workshop in Eskilstuna fitting tow bars with a 5-year warranty. Fast, affordable, nearby.",
+    "yearsBadge": "Car workshop in Eskilstuna",
+    "reviewsBadge": "4.6/5 on Reco",
+    "valuesTitle": "Why us",
+    "v1Title": "Local",
+    "v1Body": "We're in Eskilstuna. You always talk to a real mechanic.",
+    "v2Title": "300 kr cheaper",
+    "v2Body": "We match Dragkrokexperten — then deduct 300 kr.",
+    "v3Title": "5-year warranty",
+    "v3Body": "On both hardware and installation. We stand behind the work."
+  },
+  "warranty": {
+    "title": "5-year warranty",
+    "intro": "We give a 5-year warranty on every tow bar and wiring kit we install.",
+    "coversTitle": "What the warranty covers",
+    "covers": [
+      "Hardware faults on the tow bar",
+      "Wiring kit faults caused by the installation",
+      "Bracket loosening under normal use"
+    ],
+    "notCoversTitle": "What the warranty does NOT cover",
+    "notCovers": [
+      "Damage from overload beyond your car's tow capacity",
+      "External damage, collision, rust from gravel/salt",
+      "Modifications done by a third party"
+    ],
+    "claimTitle": "Claim a warranty",
+    "claimBody": "Email bokning@speedybilservice.se with your booking number and description. We reply within 1 business day."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      { "q": "Does the car need to be inspected after installation?", "a": "No. We register the installation directly with Transportstyrelsen via our workshop authorisation — nothing extra for you." },
+      { "q": "How long does installation take?", "a": "Around 2 hours for most cars. Electric retractable models can take up to 3 hours." },
+      { "q": "Can my car take a tow bar?", "a": "Almost every passenger car and SUV. Enter your reg number on the home page and you'll see immediately." },
+      { "q": "What's the difference between fixed and detachable?", "a": "Fixed stays on. Detachable comes off when not towing — discreet but slightly more expensive." },
+      { "q": "Does a tow bar affect my car insurance?", "a": "No, as long as it's type-approved. We only use type-approved tow bars from Westfalia, Brink, Thule, Bosal." },
+      { "q": "How much can I tow?", "a": "Your car's tow capacity is on your registration certificate. The result page shows it for your specific car." },
+      { "q": "Can I pay with Klarna?", "a": "Yes. Split into 3 interest-free parts with Klarna, or pay with Swish or card." },
+      { "q": "What if I cancel?", "a": "Cancel at least 48 hours before — you get the deposit back. Later cancellation — we keep 490 kr for the lost slot." },
+      { "q": "Is the 300 kr discount on everything?", "a": "Yes. We match Dragkrokexperten on every tow bar and subtract 300 kr from the total incl. installation." },
+      { "q": "Do you offer mobile installation?", "a": "Not yet. We install in our workshop at Mått Johanssons Väg 14 in Eskilstuna." }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "We usually respond within one business day. Want to talk — call us.",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening hours",
+    "weekdays": "Mon–Fri",
+    "weekend": "Sat–Sun",
+    "closed": "Closed",
+    "directions": "Directions"
+  },
+  "legal": {
+    "villkorTitle": "Terms of purchase",
+    "integritetTitle": "Privacy policy",
+    "cookiesTitle": "Cookies"
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "We couldn't find the page you were looking for. Back to home?",
+    "goHome": "To home",
+    "serverTitle": "Something went wrong",
+    "serverBody": "Try again in a moment or call us on 016-542 38 28.",
+    "retry": "Try again"
+  }
+}
